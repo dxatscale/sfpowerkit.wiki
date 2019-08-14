@@ -1,6 +1,6 @@
 ## Stable Releases
 
-sfpowerkit team will only release an update to SFPowerkit on Wednesday's only. The major/minor version is incremented for every release
+sfpowerkit team will release an update to SFPowerkit on Wednesday's only. The major/minor version is incremented for every release
 
 This version is based on the release branch and released to npm and a github release is created featuring the highlights of the release. If any critical bug is reported, a hotfix branch will be spun off, reviewed, tested, and then merged onto  the release branch as soon as possible and then retrofitted to our development branches
 
