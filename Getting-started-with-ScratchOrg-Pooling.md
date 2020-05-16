@@ -10,7 +10,7 @@ Here are the steps to getting started
 
 ### 2. Build a pool configuration 
 
-The sample schema is available in schemas\pool and the explanation of the schema is available here
+The sample schema is available in schemas\pool and the explanation of the schema is available [here](https://github.com/Accenture/sfpowerkit/wiki/ScratchOrg-Pooling-Schema)
 
 ### 3. Create a Pool 
 Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server.
