@@ -1,0 +1,23 @@
+Salesforce snapshot is delayed by couple of releases making scratch org based Pull Request validation an incredibly painful affair after the project has grown into some size. It is also difficult when large managed packages are involved. This command presents an interim solution to reduce the time to create a just in time Scratch Org by creating a pool of scratch org's ahead
+
+Here are the steps to getting started
+
+### 1. Install the supporting fields and validation rule to DevHub
+
+  `cd src_salesforce_packages/scratchorgpool`
+
+  `sfdx force:source:deploy -p force-app -u Devhub -w 30`
+
+### 2. Build a pool configuration 
+
+The sample schema is available in schemas\pool and the explanation of the schema is available here
+
+### 3. Create a Pool 
+Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server.
+   
+`sfdx sfpowerkit:pool:create -f <config_file_path> -u Devhub`
+
+### 4. Utilize further commands
+
+Utilize further commands such as **pool:fetch** to fetch a free scratch org from the pool, andv**pool:list** and **pool:hydrate ** to manage the pool
+
