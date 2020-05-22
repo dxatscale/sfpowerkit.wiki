@@ -8,7 +8,7 @@ Here are the steps to getting started
 
   `sfdx force:source:deploy -p force-app -u Devhub -w 30`
 
-Ensure modify all permission to ScratchOrgInfo object is added to the DX permissionset or profile that is being assigned to you developers
+Ensure modify all permission to ScratchOrgInfo object is added to the DX permissionset or profile that is being assigned to you developers. Also ensure the required permissions are set for the new fields being deployed.
 
 ### 2. Build a pool configuration 
 
