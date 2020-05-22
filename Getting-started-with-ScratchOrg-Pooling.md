@@ -1,4 +1,6 @@
-Salesforce snapshot is delayed by couple of releases making scratch org based Pull Request validation an incredibly painful affair after the project has grown into some size. It is also difficult when large managed packages are involved. This command presents an interim solution to reduce the time to create a just in time Scratch Org by creating a pool of scratch org's ahead
+Salesforce snapshot is delayed by couple of releases making scratch org based Pull Request validation an incredibly painful affair after the project has grown into some size. It is also difficult when large managed packages are involved. This command presents an interim solution to reduce the time to create a just in time Scratch Org by creating a pool of scratch org's ahead in time usually using a build server. 
+
+Please note to get this solution working, additional fields need to be deployed to DevHub. This involves storing the password of generated Scratchorg. We recommend utilising the 'user mode' option for additional security, where each if the listed user have to verify their email to consume the scratchorg. To use the generated Scratchorg in Build servers, utilize the JWT grant method utilizing the same credentials used to authenticate devhub to authenticate to these scratchorgs.
 
 Here are the steps to getting started
 
