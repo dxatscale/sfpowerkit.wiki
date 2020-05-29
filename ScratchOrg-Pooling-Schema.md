@@ -1,22 +1,22 @@
 ```
 {
   "pool": {
-    "expiry": 1, // Number, Days which the scratch org  need to be expired 
-     "max_allocation": 10 // Number of scratch orgs to be allocated, This field will be ignored if pool users are utilized
-    "config_file_path": "config/project-scratch-def.json", // String, Path to config file path for the scratch org
-    "script_file_path": "scripts/so_script.sh", // String, Path to script file path to be executed, the pool commands will be pass two parameters one is the scratchorg username and devhub user name as %1 and %2
-    "tag": "sfpowerkit" //String, Name of the pool
-     "relax_ip_ranges": [  //Array, Optional, IP Ranges to be relaxed for the created scratch orgs, to be used when pool users are not provided
-      {
-        "start": "49.0.0.0",   //String, Beginning IP Range
-        "end": "49.255.255.255" //String, End IP Range
-      },
-      {
-        "start": "42.0.0.0",
-        "end": "42.255.255.255"
-      }
-    ],
-  },
+        "expiry": 1, // Number, Days which the scratch org  need to be expired 
+        "max_allocation": 10, // Number of scratch orgs to be allocated, This field will be ignored if pool users are utilized
+        "config_file_path": "config/project-scratch-def.json", // String, Path to config file path for the scratch org
+        "script_file_path": "scripts/so_script.sh", // String, Path to script file path to be executed, the pool commands will be pass two parameters one is the scratchorg username and devhub user name as %1 and %2
+        "tag": "sfpowerkit", //String, Name of the pool
+        "relax_ip_ranges": [  //Array, Optional, IP Ranges to be relaxed for the created scratch orgs, to be used when pool users are not provided
+        {
+          "start": "49.0.0.0",   //String, Beginning IP Range
+          "end": "49.255.255.255" //String, End IP Range
+        },
+        {
+          "start": "42.0.0.0",
+          "end": "42.255.255.255"
+        }
+      ]
+    },
   "poolUsers": [ //Array, Optional list of pool users, 
     {
       "max_allocation": 5,    // Number, Max Scratch Orgs to be allocated for this user
