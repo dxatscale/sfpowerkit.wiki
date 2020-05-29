@@ -2,7 +2,7 @@
 {
   "pool": {
         "expiry": 1, // Number, Days which the scratch org  need to be expired 
-        "tag":"core",
+        "tag":"core", //required flag to create the pool with a grouping tag
         "max_allocation": 10, // Number of scratch orgs to be allocated, This field will be ignored if pool users are utilized
         "config_file_path": "config/project-scratch-def.json", // String, Path to config file path for the scratch org
         "script_file_path": "scripts/so_script.sh", // String, Path to script file path to be executed, the pool commands will be pass two parameters one is the scratchorg username and devhub user name as %1 and %2
