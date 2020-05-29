@@ -23,5 +23,5 @@ Run the following command to create a scratch org pool by passing in the path to
 
 ### 4. Utilize further commands
 
-Utilize further commands such as [`sfpowerkit:pool:fetch`](#sfpowerkitpoolfetch) to fetch a free scratch org from the pool, and [`sfpowerkit:pool:list`](#sfpowerkitpoollist) and [`sfpowerkit:pool:delete`](#sfpowerkitpooldelete)  to manage the pool
+Utilize further commands such as [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) to fetch a free scratch org from the pool, and [`sfpowerkit:pool:list`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoollist) and [`sfpowerkit:pool:delete`](https://github.com/Accenture/sfpowerkit#sfpowerkitpooldelete)  to manage the pool
 
