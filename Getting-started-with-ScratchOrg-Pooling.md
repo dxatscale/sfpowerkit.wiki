@@ -13,6 +13,7 @@ Here are the steps to getting started
 Ensure modify all permission to ScratchOrgInfo object is added to the DX permissionset or profile that is being assigned to you developers. Also ensure the required permissions are set for the new fields being deployed.
 
 ### 2. Build a pool configuration
+A pool configuration file is required to define the shape of a scratch org pool, including its identifier, size, and expiry. For a full list of options, please refer to the table below. You can also find a detailed explanation of the schema [here](https://github.com/Accenture/sfpowerkit/wiki/ScratchOrg-Pooling-Schema), and example configuration files at https://github.com/Accenture/sfpowerkit/tree/master/schemas/pool.
  
 | Field            | Type   | Description                                                      |
 |------------------|--------|------------------------------------------------------------------|
@@ -23,8 +24,6 @@ Ensure modify all permission to ScratchOrgInfo object is added to the DX permiss
 | script_file_path | String | Path to a script file to be executed e.g. to install dependencies in scratch orgs | 
 | relax_ip_ranges  | Array  | IP address ranges from which clients can access created scratch orgs. |
 | poolUsers | Array | List of pool users and their min/max scratch org allocation, expiry, email and priority |
-
-The sample schema is available in schemas\pool and the explanation of the schema is available [here].(https://github.com/Accenture/sfpowerkit/wiki/ScratchOrg-Pooling-Schema)
 
 ### 3. Create a Pool 
 Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server.
