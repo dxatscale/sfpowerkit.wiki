@@ -25,6 +25,8 @@ A pool configuration file is required to define the shape of a scratch org pool,
 | relax_ip_ranges  | Array  | IP address ranges from which clients can access created scratch orgs. |
 | poolUsers | Array | List of pool users and their min/max scratch org allocation, expiry, email and priority |
 
+If neither IP ranges or pool users are specified in the pool configuration, then pooled scratch orgs will only be accessible through JWT authentication. 
+ 
 ### 3. Create a Pool 
 Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server.
    
