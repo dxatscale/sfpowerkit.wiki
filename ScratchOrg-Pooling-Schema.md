@@ -2,12 +2,12 @@
 {
   "pool": {
         "expiry": 1, // Number, Days which the scratch org  need to be expired 
-        "tag":"core", //required flag to create the pool with a grouping tag
-        "max_allocation": 10, // Number of scratch orgs to be allocated, This field will be ignored if pool users are utilized
-        "config_file_path": "config/project-scratch-def.json", // String, Path to config file path for the scratch org
-        "script_file_path": "scripts/so_script.sh", // String, Path to script file path to be executed, the pool commands will be pass two parameters one is the scratchorg username and devhub user name as %1 and %2
-        "tag": "sfpowerkit", //String, Name of the pool
-        "relax_ip_ranges": [  //Array, Optional, IP Ranges to be relaxed for the created scratch orgs, to be used when pool users are not provided
+        "tag":"core", //String,required,flag to create the pool with a grouping tag
+        "max_allocation": 10, // Number, Required, Number of scratch orgs to be allocated, This field will be ignored if pool users are utilized
+        "config_file_path": "config/project-scratch-def.json", // String, Required, Path to config file path for the scratch org
+        "script_file_path": "scripts/so_script.sh", // String, Optional, Path to script file path to be executed, the pool commands will be pass two parameters one is the scratchorg username and devhub user name as %1 and %2
+        "tag": "sfpowerkit", //String, Required, Name of the pool
+        "relax_ip_ranges": [  //Array, Optional, IP Ranges to be relaxed for the created scratch orgs, to be used when pool users are not provided. This helps to skip validate email id when users are logging to a Scratchorg using username/password
         {
           "start": "49.0.0.0",   //String, Beginning IP Range
           "end": "49.255.255.255" //String, End IP Range
