@@ -1,11 +1,14 @@
+sfpowerkit uses a trunk based deployment with monthly releases. We aggregate all the changes that we are working on a given month and take it through alpha, beta stages. 
+We might drop earlier merged commands/updates or hide it from documentation as it progresses through the stages  
+
 ## Stable Releases
 
-sfpowerkit team will release an update to SFPowerkit on Wednesday's only. The major/minor version is incremented for every release
+The major/minor version is incremented for every release
 
-This version is based on the release branch and released to npm and a github release is created featuring the highlights of the release. If any critical bug is reported, a hotfix branch will be spun off, reviewed, tested, and then merged onto  the release branch as soon as possible and then retrofitted to our development branches
+The release pipelines will promote the latest beta version and will tag with 'latest' identifier.
 
 ## Unstable Releases
 
-This release is straight from our master branch, as soon as a feature, enhancement or bug fix is reviewed and merged. We might not have run any regression tests at this stage. The build is tagged as alpha and deployed to npm repository with alpha version incremented and usually features the major/minor of the upcoming build
+For every successful merge, a new version is created and tagged as 'alpha'. After  testing and feedback, the build might get dropped or would progress to beta and then finally to prod (latest)
 
  
