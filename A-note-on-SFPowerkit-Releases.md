@@ -1,4 +1,4 @@
-sfpowerkit uses a trunk based deployment with monthly releases. We aggregate all the changes that we are working on a given month and take it through alpha, beta stages. 
+sfpowerkit uses a trunk based development with monthly releases. We aggregate all the changes that we are working on a given month and take it through alpha, beta stages. 
 We might drop earlier merged commands/updates or hide it from documentation as it progresses through the stages  
 
 ## Stable Releases
