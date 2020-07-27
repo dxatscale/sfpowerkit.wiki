@@ -21,7 +21,7 @@ A pool configuration file is required to define the shape of a scratch org pool,
 | tag              | String | (Required) Identifier for the pool created                       |
 | max_allocation   | Number | (Required) Size of the pool, ignored if pool users are specified |
 | config_file_path | String | (Required) Path to the scratch org definition file               |
-| script_file_path | String | Path to a script file to be executed e.g. to install dependencies in scratch orgs. Currently supports batch file or shell scripts which gets executed by cmd or bash respectively. The script will be passed two arguments the scratchorg username and devhub username respectively | 
+| script_file_path | String | Path to a script file to be executed e.g. to install dependencies in scratch orgs. Currently supports batch file or shell scripts which gets executed by cmd or bash respectively. The script will be passed two arguments the scratchorg username and devhub username respectively as %1 and %2 | 
 | relax_ip_ranges  | Array  | Relax IP address ranges from which clients can access created scratch orgs. |
 |relax_all_ip_ranges | Boolean | Relax All IP address ranges from which clients can access created scratch orgs. |
 | poolUsers | Array | List of pool users and their min/max scratch org allocation, expiry, email and priority |
