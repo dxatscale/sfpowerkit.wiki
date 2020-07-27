@@ -1,4 +1,4 @@
-## Passing Script file to execute and specific IP range to relax
+## Config with Script file and specific IP range to relax
 ```
 {
   "pool": {
