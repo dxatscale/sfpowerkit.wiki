@@ -38,7 +38,7 @@
         "tag":"sfpowerkit",
         "max_allocation": 10,
         "config_file_path": "config/project-scratch-def.json",
-        "relax_all_ip_ranges": True
+        "relax_all_ip_ranges": true
     },
   "poolUsers": [
     {
