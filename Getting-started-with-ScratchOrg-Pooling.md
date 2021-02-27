@@ -46,6 +46,10 @@ The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkit
 For the CI use case, it is recommended to authenticate to a pooled scratch org via JWT - again using https://test.salesforce.com as the instance URL. Wade Wegner has written a detailed [Blog](http://www.wadewegner.com/2018/01/jwt-oauth-with-scratch-orgs/) on how to use this.
 
 
+#### 4.2. Fetch pool when developer profile doesn't have to scratch org info records.
+When using [Free Limited Access License ](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/dev_hub_license.htm) or developer profile is DevHub, developers may not have access to the scratch orgs created in the pool by Admin/CI user. In such case Create 2 public 2 public group 1. CI_Admin ( Admin users/ CI users who creates scratch orgs in pool) 2. Dev_pool (developers who are allowed to fetch scratch orgs from pool), Then create a below sharing rule.
+
+
 
 ### 5. Utilize further commands
 
