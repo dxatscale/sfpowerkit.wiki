@@ -34,7 +34,7 @@ Run the following command to create a scratch org pool by passing in the path to
 `sfdx sfpowerkit:pool:create -f <config_file_path> -v Devhub`
 
 ### 4. Fetch scratch org from a pool
-The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command is used to fetch a scratch org from a pool. The username and password of the scratch org are outputted by the command, and can be used by developers to sign into the scratch org at https://test.salesforce.com.
+The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command is used to fetch a scratch org from a pool. The username and password of the scratch org is an output of the command, and can be used by developers to sign into the scratch org at https://test.salesforce.com.
 
 `sfdx sfpowerkit:pool:fetch --tag my_pool --v Devhub`
 
@@ -46,8 +46,10 @@ The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkit
 For the CI use case, it is recommended to authenticate to a pooled scratch org via JWT - again using https://test.salesforce.com as the instance URL. Wade Wegner has written a detailed [Blog](http://www.wadewegner.com/2018/01/jwt-oauth-with-scratch-orgs/) on how to use this.
 
 
-#### 4.2. Fetch pool when developer profile doesn't have to scratch org info records.
-When using [Free Limited Access License ](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/dev_hub_license.htm) or developer profile is DevHub, developers may not have access to the scratch orgs created in the pool by Admin/CI user. In such case Create 2 public 2 public group 1. CI_Admin ( Admin users/ CI users who creates scratch orgs in pool) 2. Dev_pool (developers who are allowed to fetch scratch orgs from pool), Then create a below sharing rule.
+#### 4.2. Fetch pool when developer profile doesn't have access to scratch org info records.
+When using [Free Limited Access License ](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/dev_hub_license.htm) or developer profile in DevHub, developers may not have access to the scratch orgs created in the pool by Admin/CI user. In such case Create two public group 
+1. CI_Admin ( Admin users/ CI users who creates scratch orgs in pool) 
+2. Dev_pool (developers who are allowed to fetch scratch orgs from pool), Then create a below sharing rule.
 
 ![ScratchOrgInfo SharingRule](https://github.com/Accenture/sfpowerkit/blob/main/docs/ScratchOrgInfoSharingRule.JPG)
 
