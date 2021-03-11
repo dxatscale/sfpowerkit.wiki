@@ -36,12 +36,12 @@ Run the following command to create a scratch org pool by passing in the path to
 ### 4. Fetch scratch org from a pool
 The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command is used to fetch a scratch org from a pool. The username and password of the scratch org is an output of the command, and can be used by developers to sign into the scratch org at https://test.salesforce.com.
 
-`sfdx sfpowerkit:pool:fetch --tag my_pool --v Devhub`
+`sfdx sfpowerkit:pool:fetch --tag my_pool -v Devhub`
 
 #### 4.1. Fetch pool on-behalf of a user
 The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command can be used to fetch a scratch org from a pool on-behalf of a user. The scratch org details with username and password will be sent to the user email, by using -s | --sendtouser flag with devhub username of the user on-behalf the fetch is used. 
 
-`sfdx sfpowerkit:pool:fetch --tag my_pool --v Devhub -s testuser@test.com`
+`sfdx sfpowerkit:pool:fetch --tag my_pool -v Devhub -s testuser@test.com`
 
 For the CI use case, it is recommended to authenticate to a pooled scratch org via JWT - again using https://test.salesforce.com as the instance URL. Wade Wegner has written a detailed [Blog](http://www.wadewegner.com/2018/01/jwt-oauth-with-scratch-orgs/) on how to use this.
 
