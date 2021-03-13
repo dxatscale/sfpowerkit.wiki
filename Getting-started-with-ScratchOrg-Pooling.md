@@ -6,9 +6,7 @@ Here are the steps to getting started
 
 ### 1. Install the supporting fields and validation rule to DevHub
 
-  `cd src_salesforce_packages/scratchorgpool`
-
-  `sfdx force:source:deploy -p force-app -u Devhub -w 30`
+Visit [Installation instruction](https://github.com/Accenture/sfpowerkit/tree/main/src_saleforce_packages/scratchorgpool)
 
 Ensure modify all permission to ScratchOrgInfo object is added to the DX permissionset or profile that is being assigned to you developers. Also ensure the required permissions are set for the new fields being deployed.
 
