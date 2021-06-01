@@ -27,12 +27,12 @@ A pool configuration file is required to define the shape of a scratch org pool,
 If neither IP ranges or pool users are specified in the pool configuration, then pooled scratch orgs will only be accessible through JWT authentication. 
  
 ### 3. Create a Pool 
-Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server.
+Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server. We recommend you utilize sfdx:auth:sfdxurl:store (https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_auth_sfdxurl.htm) while authenticating to DevHub to enable a seamless experience while fetching scratchorg from the pool
    
 `sfdx sfpowerkit:pool:create -f <config_file_path> -v Devhub`
 
 ### 4. Fetch scratch org from a pool
-The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command is used to fetch a scratch org from a pool. The username and password of the scratch org is an output of the command, and can be used by developers to sign into the scratch org at https://test.salesforce.com.
+The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkitpoolfetch) command is used to fetch a scratch org from a pool. 
 
 `sfdx sfpowerkit:pool:fetch --tag my_pool -v Devhub`
 
@@ -41,8 +41,10 @@ The [`sfpowerkit:pool:fetch`](https://github.com/Accenture/sfpowerkit#sfpowerkit
 
 `sfdx sfpowerkit:pool:fetch --tag my_pool -v Devhub -s testuser@test.com`
 
-For the CI use case, it is recommended to authenticate to a pooled scratch org via JWT - again using https://test.salesforce.com as the instance URL. Wade Wegner has written a detailed [Blog](http://www.wadewegner.com/2018/01/jwt-oauth-with-scratch-orgs/) on how to use this.
+For the CI use case, the following mechanisms are available
 
+- Authenticate to the fetched scratchorg using JWT using https://test.salesforce.com as the instance URL. Follow this [Blog](http://www.wadewegner.com/2018/01/jwt-oauth-with-scratch-orgs/) for more info
+- Or, ensure the scratch org pools is created using a user who is authenticated to DevHub using sfdx auth:sfdxurl:store, this enables the scratch orgs to be auto authenticated
 
 #### 4.2. Fetch pool when developer profile doesn't have access to scratch org info records.
 When using [Free Limited Access License ](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/dev_hub_license.htm) or developer profile in DevHub, developers may not have access to the scratch orgs created in the pool by Admin/CI user. In such case Create two public group 
