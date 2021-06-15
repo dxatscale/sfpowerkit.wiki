@@ -24,10 +24,10 @@ A pool configuration file is required to define the shape of a scratch org pool,
 |relax_all_ip_ranges | Boolean | Relax All IP address ranges from which clients can access created scratch orgs. |
 | poolUsers | Array | List of pool users and their min/max scratch org allocation, expiry, email and priority |
 
-If neither IP ranges or pool users are specified in the pool configuration, then pooled scratch orgs will only be accessible through JWT authentication. 
+If neither IP ranges or pool users are specified in the pool configuration, then pooled scratch orgs will only be accessible through JWT authentication or the AuthURL (provided pool was created by a user who has authenticated to the DevHub using sfdx:auth:sfdxurl:store). 
  
 ### 3. Create a Pool 
-Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the devhub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server. We recommend you utilize sfdx:auth:sfdxurl:store (https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_auth_sfdxurl.htm) while authenticating to DevHub to enable a seamless experience while fetching scratchorg from the pool
+Run the following command to create a scratch org pool by passing in the path to the pool configuration file and the DevHub. You might need to run this command in a scheduler to maintain a healthy pool for your CI server. We recommend you utilize sfdx:auth:sfdxurl:store (https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_auth_sfdxurl.htm) while authenticating to DevHub to enable a seamless experience while fetching scratchorg from the pool
    
 `sfdx sfpowerkit:pool:create -f <config_file_path> -v Devhub`
 
