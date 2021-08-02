@@ -1,3 +1,11 @@
+## Schema
+
+JSON Schema for the pool configuration is available at the link
+
+https://raw.githubusercontent.com/Accenture/sfpowerkit/main/resources/so_pool_config.schema.json
+
+
+
 ## Config with Script File and specific IP range to relax (tag mode)
 
 IP ranges have to be relaxed when using tag mode to skip verification emails all Scratch Orgs created will have the creation email set to the user who triggered the pool.
