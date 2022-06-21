@@ -20,13 +20,13 @@ SFPowerkit includes a set of extensions to the Salesforce DX CLI and features th
 * Apex test Coverage
 * Org Health Check
 * DX Unlocked Package Related helper function
-* Install dependencies of a sfdx project (Modification on awesome script by Fabien
-* Validate the metadata of package whether it contains only second-generation packageable (2GP) pacakgeable components
+* Install dependencies of a sfdx project (Modification on awesome script by Fabien)
+* Validate the metadata of package whether it contains only second-generation packageable (2GP) packageable components
 * Miscellaneous Helpers
 * Trigger activation/ deactivation
   * Duplicate rules activation / deactivation
-  * Matchig rules activation / deactivation
-* Scatch Org count information
+  * Matching rules activation / deactivation
+* Scratch Org count information
 * Apex test suite to apex tests convertor
 
 These commands can be utilized in your CI/CD pipelines to orchestrate your deployments and for environment management. We are actively working on this as we gather automation requirements across projects and will keep these commands updated and add new ones as we develop them.
