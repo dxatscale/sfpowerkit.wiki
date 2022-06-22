@@ -2,7 +2,7 @@ Salesforce DX (Developer Experience) is revolutionizing the way development and 
 
 One of the most important element in DX, is Salesforce DX CLI, which provides a large collection of commands and utilities to aid the development. Salesforce DX CLI is highly extensible, thanks to its underpinnings on heroku’s oclif.
 
-This makes it easy to create plugins that can be applied across different aspects of the Salesforce Application Lifecycle Management(ALM). You can read about it more in this blogpost
+This makes it easy to create plugins that can be applied across different aspects of the Salesforce Application Lifecycle Management(ALM). 
 
 As part of the Accenture Salesforce Business Group in Australia/New Zealand, we have been adopting Salesforce DX for several projects, some of which are greenfield and other multi year org’s being transformed into a source driven model utilizing scratch orgs, unlocked packaging and the whole of Salesforce DX goodies.
 
@@ -17,16 +17,16 @@ SFPowerkit includes a set of extensions to the Salesforce DX CLI and features th
   * Create a connected App
   * Retrieve the key for a connected app
 * Org Health Checks
-* Apex test Coverage
+* Apex Test Coverage
 * Org Health Check
 * DX Unlocked Package Related helper function
 * Install dependencies of a sfdx project (Modification on awesome script by Fabien)
 * Validate the metadata of package whether it contains only second-generation packageable (2GP) packageable components
 * Miscellaneous Helpers
 * Trigger activation/ deactivation
-  * Duplicate rules activation / deactivation
-  * Matching rules activation / deactivation
-* Scratch Org count information
-* Apex test suite to apex tests convertor
+  * Duplicate Rules Activation / Deactivation
+  * Matching Rules Activation / Deactivation
+* Scratch Org Count Information
+* Apex Test Suite to Apex Tests Convertor
 
 These commands can be utilized in your CI/CD pipelines to orchestrate your deployments and for environment management. We are actively working on this as we gather automation requirements across projects and will keep these commands updated and add new ones as we develop them.
