@@ -2,7 +2,7 @@
 
 JSON Schema for the pool configuration is available at the link
 
-https://raw.githubusercontent.com/Accenture/sfpowerkit/main/resources/so_pool_config.schema.json
+https://raw.githubusercontent.com/dxatscale/sfpowerkit/main/resources/so_pool_config.schema.json
 
 ## Examples
 
