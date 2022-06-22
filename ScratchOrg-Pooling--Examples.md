@@ -1,8 +1,6 @@
 ## Schema
 
-JSON Schema for the pool configuration is available at the link
-
-https://raw.githubusercontent.com/dxatscale/sfpowerkit/main/resources/so_pool_config.schema.json
+JSON Schema for the pool configuration is available at the [link](https://github.com/dxatscale/sfpowerkit/blob/main/resources/so_pool_config.schema.json)
 
 ## Examples
 
