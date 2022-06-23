@@ -13,7 +13,7 @@ Ensure modify all permission to ScratchOrgInfo object is added to the DX permiss
 ### 2. Build a pool configuration
 **TODO**: Additional review needed to align this to dxatscale/sfpowerscripts Pool Configuration [Schema File](https://github.com/dxatscale/sfpowerscripts/blob/main/packages/sfpowerscripts-cli/resources/schemas/pooldefinition.schema.json).  Review and align to GitBook.
 
-A pool configuration file is required to define the shape of a scratch org pool, including its identifier, size, and expiry. For a full list of options, please refer to the table below. You can also find a detailed explanation of the schema [here](https://github.com/Accenture/sfpowerkit/wiki/ScratchOrg-Pooling-Schema), and example configuration files at [schemas/pool](https://github.com/Accenture/sfpowerkit/tree/master/schemas/pool).
+A pool configuration file is required to define the shape of a scratch org pool, including its identifier, size, and expiry. For a full list of options, please refer to the table below. You can also find a detailed explanation of the schema [here](https://github.com/dxatscale/sfpowerkit/wiki/ScratchOrg-Pooling--Examples#schema), and example configuration files at [schemas/pool](https://github.com/Accenture/sfpowerkit/tree/master/schemas/pool).
  
 | Field            | Type   | Description                                                      |
 |------------------|--------|------------------------------------------------------------------|
