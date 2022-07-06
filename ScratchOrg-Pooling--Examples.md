@@ -42,7 +42,6 @@ IP ranges have to be relaxed when using tag mode to skip verification emails all
         "relax_all_ip_ranges": true,  
         "script_file_path": "scripts/so_script.sh"
     }
-  ]
 }
 ```
 
