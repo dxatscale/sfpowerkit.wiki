@@ -54,7 +54,7 @@ IP ranges have to be relaxed when using tag mode to skip verification emails all
         "tag":"sfpowerkit",
         "max_allocation": 10,
         "config_file_path": "config/project-scratch-def.json",
-        "script_file_path": "scripts/so_script.sh",
+        "script_file_path": "scripts/so_script.sh"
     },
   "poolUsers": [
     {
