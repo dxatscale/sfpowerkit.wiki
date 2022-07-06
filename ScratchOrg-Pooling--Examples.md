@@ -40,7 +40,7 @@ IP ranges have to be relaxed when using tag mode to skip verification emails all
         "max_allocation": 10,
         "config_file_path": "config/project-scratch-def.json",
         "relax_all_ip_ranges": true,  
-        "script_file_path": "scripts/so_script.sh",
+        "script_file_path": "scripts/so_script.sh"
     }
   ]
 }
